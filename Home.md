@@ -3,7 +3,8 @@ TUTKit on mõeldud tudengitele/õpilastele kohaks, kust saab abi küsida õppeai
 TUTKiti portaalis saad:
 * abi küsida
 * vastata teiste küsimustele
-* hinnata küsimusi/vastuseid
+* hinnata küsimusi/vastuseid  
+  
 Küsimusi ja vastuseid saavad vaadata kõik, aga vastamiseks ja hindamiseks peate olema kasutaja loonud.  
 ***
 
