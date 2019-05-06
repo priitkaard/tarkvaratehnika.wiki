@@ -5,7 +5,7 @@ TUTKiti portaalis saad:
 * vastata teiste küsimustele
 * hinnata küsimusi/vastuseid  
   
-Küsimusi ja vastuseid saavad vaadata kõik, aga vastamiseks ja hindamiseks peate olema kasutaja loonud.  
+Küsimusi ja vastuseid saavad vaadata kõik, aga vastamiseks ja hindamiseks peate olema kasutaja loonud. Küsimuste leidmise hõlbustamiseks on leheküljel otsing ning saate sorteerida vastavate kriteeriumite järgi.  
 ***
 
 ![](https://www.upload.ee/image/9924045/QuickDBD-Free_Diagram.png)
