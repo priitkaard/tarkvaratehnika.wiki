@@ -7,5 +7,6 @@ TUTKiti portaalis saad:
   
 Küsimusi ja vastuseid saavad vaadata kõik, aga vastamiseks ja hindamiseks peate olema kasutaja loonud. Küsimuste leidmise hõlbustamiseks on leheküljel otsing ning saate sorteerida vastavate kriteeriumite järgi.  
 ***
+ http://tutkit.s3-website.eu-north-1.amazonaws.com/
 
 
